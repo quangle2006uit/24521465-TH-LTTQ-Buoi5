@@ -1,0 +1,335 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\TH5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai11.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai11.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai10.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai10.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai9.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai9.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai8.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai8.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai6.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai6.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\bai10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai10.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|c:\\users\\admin\\source\\repos\\th5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai8.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai11.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai9.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|C:\\Users\\Admin\\source\\repos\\TH5\\bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{0C12B97F-5A60-41DC-B22D-7C75178E4DC8}|TH5.csproj|solutionrelative:bai6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 205,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bai11.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.Designer.cs",
+              "RelativeDocumentMoniker": "Bai11.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.Designer.cs",
+              "RelativeToolTip": "Bai11.Designer.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAAA8BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:08:34.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bai10.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.Designer.cs",
+              "RelativeDocumentMoniker": "Bai10.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.Designer.cs",
+              "RelativeToolTip": "Bai10.Designer.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwM8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T08:03:44.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Bai9.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.Designer.cs",
+              "RelativeDocumentMoniker": "Bai9.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.Designer.cs",
+              "RelativeToolTip": "Bai9.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:57:02.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Bai8.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.Designer.cs",
+              "RelativeDocumentMoniker": "Bai8.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.Designer.cs",
+              "RelativeToolTip": "Bai8.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:52:26.384Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Bai6.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.Designer.cs",
+              "RelativeDocumentMoniker": "Bai6.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.Designer.cs",
+              "RelativeToolTip": "Bai6.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAiwDgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:42:54.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.Designer.cs",
+              "RelativeToolTip": "Form1.Designer.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA0wPcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T07:37:46.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Bai11.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.cs",
+              "RelativeDocumentMoniker": "Bai11.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.cs",
+              "RelativeToolTip": "Bai11.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAiwGgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T06:00:55.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Bai11.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.cs",
+              "RelativeDocumentMoniker": "Bai11.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai11.cs [Design]",
+              "RelativeToolTip": "Bai11.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T05:42:00.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Bai10.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.cs",
+              "RelativeDocumentMoniker": "Bai10.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.cs",
+              "RelativeToolTip": "Bai10.cs",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAiwJwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:57:12.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Bai10.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.cs",
+              "RelativeDocumentMoniker": "Bai10.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai10.cs [Design]",
+              "RelativeToolTip": "Bai10.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-11T02:50:55.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Bai9.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.cs",
+              "RelativeDocumentMoniker": "Bai9.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.cs",
+              "RelativeToolTip": "Bai9.cs",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAiwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:47:33.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Bai9.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.cs",
+              "RelativeDocumentMoniker": "Bai9.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai9.cs [Design]",
+              "RelativeToolTip": "Bai9.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T15:40:45.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Bai8.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.cs",
+              "RelativeDocumentMoniker": "Bai8.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.cs",
+              "RelativeToolTip": "Bai8.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAiwFsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:41:45.286Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Bai8.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.cs",
+              "RelativeDocumentMoniker": "Bai8.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai8.cs [Design]",
+              "RelativeToolTip": "Bai8.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:36:33.967Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:21:52.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Bai6.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.cs",
+              "RelativeDocumentMoniker": "Bai6.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.cs",
+              "RelativeToolTip": "Bai6.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:09:11.586Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Bai6.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.cs",
+              "RelativeDocumentMoniker": "Bai6.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Bai6.cs [Design]",
+              "RelativeToolTip": "Bai6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T02:07:59.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAxwG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:56:58.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TH5\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T00:54:34.586Z"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 24,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
